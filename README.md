@@ -1,4 +1,6 @@
-# Pump Sprint — Graduation-Runway Tight-Trail Bot
+# pump-sprint-20261211-cfe357
+
+Graduation-runway tight-trail bot.
 
 Entry for [Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins](https://make.fun/bounty/u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3) on make.fun.
 
